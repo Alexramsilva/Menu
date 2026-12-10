@@ -26,6 +26,7 @@ st.title("Menú de enlaces")
 # Diccionario con opciones y links
 links = {
     "Oportunidades para tiburones": "https://abap-fi-gbgquappga3zy5xgvcqibwl.streamlit.app/",
+    "MC1500_NASDAQ": "https://nopal-quant-nasdaq1500-s267ccyff8yap8bsmcexmm.streamlit.app/",
     "Horarios": "https://scheduler-eqbyudcqtuurxkcxe8epvw.streamlit.app/",
     "Repositorio": "https://videos-class-ntxornvewsnmrkyvsuc7yu.streamlit.app/",
     "App Bitcoin": "https://app-bitcoin-zdpaws8phg4pmnvyfatacf.streamlit.app/",
