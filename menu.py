@@ -27,6 +27,7 @@ st.title("Menú de enlaces")
 links = {
     "Oportunidades para tiburones": "https://abap-fi-gbgquappga3zy5xgvcqibwl.streamlit.app/",
     "MC1500_NASDAQ": "https://nopal-quant-nasdaq1500-s267ccyff8yap8bsmcexmm.streamlit.app/",
+    "Entrada": "https://entrada-r9hxucrpbp8q77hngjlh52.streamlit.app/",
     "Horarios": "https://scheduler-eqbyudcqtuurxkcxe8epvw.streamlit.app/",
     "Repositorio": "https://videos-class-ntxornvewsnmrkyvsuc7yu.streamlit.app/",
     "App Bitcoin": "https://app-bitcoin-zdpaws8phg4pmnvyfatacf.streamlit.app/",
@@ -55,7 +56,6 @@ links = {
     "Pedido Óptimo": "https://e7r3qwij5erjhfbjifshss.streamlit.app/",
     "Game": "https://3hj5elrsp5xmisqkhfpusn.streamlit.app/",
     "Party": "https://janpw5rqpsqkkmre9tqdys.streamlit.app/",
-    "Entrada": "https://entrada-r9hxucrpbp8q77hngjlh52.streamlit.app/",
     "Roptura": "https://colab.research.google.com/drive/10CQgFDQOStj57I3GR_8vTcYxo62H9L4z?usp=sharing",
     "Bayes_Map": "https://bayesmap-kgxsvqhpmtdfukvp6qhfez.streamlit.app/",
     "RL": "https://colab.research.google.com/drive/1GtWhlRMAIMcTWnRuPpAHoqR0ymaZhOso?usp=sharing",
