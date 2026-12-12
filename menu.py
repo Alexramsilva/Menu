@@ -27,6 +27,7 @@ st.title("Menú de enlaces")
 links = {
     "Oportunidades para tiburones": "https://abap-fi-gbgquappga3zy5xgvcqibwl.streamlit.app/",
     "MC1500_NASDAQ": "https://nopal-quant-nasdaq1500-s267ccyff8yap8bsmcexmm.streamlit.app/",
+    "Lateral": "https://d7lsjyfxpfchrvheumahpa.streamlit.app/",
     "Entrada": "https://entrada-r9hxucrpbp8q77hngjlh52.streamlit.app/",
     "Horarios": "https://scheduler-eqbyudcqtuurxkcxe8epvw.streamlit.app/",
     "Repositorio": "https://videos-class-ntxornvewsnmrkyvsuc7yu.streamlit.app/",
