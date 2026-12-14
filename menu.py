@@ -29,7 +29,7 @@ links = {
     "MC1500_NASDAQ": "https://nopal-quant-nasdaq1500-s267ccyff8yap8bsmcexmm.streamlit.app/",
     "Lateral": "https://d7lsjyfxpfchrvheumahpa.streamlit.app/",
     "Entrada": "https://entrada-r9hxucrpbp8q77hngjlh52.streamlit.app/",
-    "Horarios": "https://scheduler-eqbyudcqtuurxkcxe8epvw.streamlit.app/",
+    "Fundamentales": "https://colab.research.google.com/drive/16D4MGic9nkHUGkrBkwk5bLby_TnjYIlo?usp=sharing",
     "Repositorio": "https://videos-class-ntxornvewsnmrkyvsuc7yu.streamlit.app/",
     "App Bitcoin": "https://app-bitcoin-zdpaws8phg4pmnvyfatacf.streamlit.app/",
     "Reto Actinver Kit": "https://retoactinverkid-fteok84insgc4fjes52yqz.streamlit.app/",
